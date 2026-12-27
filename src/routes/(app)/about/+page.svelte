@@ -150,6 +150,17 @@
 								<tbody>
 									<tr>
 										<td class="w-28 py-2 pr-8 text-right align-top whitespace-nowrap"
+											>27.12. - 30.12.26</td
+										>
+										<td class="py-2 align-top"
+											><em>40C3, Hamburg</em><br /><a
+												href="/works/rauschen"
+												class="underline hover:text-white">RAUSCHEN</a
+											></td
+										>
+									</tr>
+									<tr>
+										<td class="w-28 py-2 pr-8 text-right align-top whitespace-nowrap"
 											>29.10. - 01.11.26</td
 										>
 										<td class="py-2 align-top"
